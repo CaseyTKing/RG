@@ -3,7 +3,7 @@
 A small animated ASCII-art world: eight scenes, from a morning garden to fireworks at night,
 ending with a letter. Plain HTML, CSS and JavaScript (ES modules). No build step, no dependencies.
 
-https://caseytking.github.io/RG/
+riminy.2kp8nw78bf.workers.dev
 
 ## Making it yours
 
